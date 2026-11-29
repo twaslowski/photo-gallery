@@ -2,7 +2,7 @@ version: "3"
 tasks:
   run:
     desc: Run hugo server, including drafts
-    cmd: hugo server -D
+    cmd: hugo server -D --config hugo.toml,hugo.local.toml
 
   build:
     desc: Run hugo server, including drafts
