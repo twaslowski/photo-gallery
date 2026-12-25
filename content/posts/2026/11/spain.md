@@ -1,5 +1,5 @@
 +++
-date = '2026-11-20T15:00:00+01:00'
+date = '2026-12-25T15:00:00Z'
 draft = true
 title = "No Luck in Malaga"
 image = '2026/11/marbella-palm-trees.avif'
@@ -23,13 +23,18 @@ to hop into a final call in the taxi to our accommodation for an upcoming projec
 
 When we got to our Airbnb, I got to unpack while Liza was still busy with her call.
 To my dismay, the first thing I found while checking out the kitchen was a live cockroach, lying on its
-back, directly on the kitchen counter. Fantastic.
+back, directly on the kitchen counter.
+
+Now, I don't _hate_ cockroaches. I've shared rooms with them in various hostels, and never really
+minded that much.
+That said, this was a place where we were going to stay for an entire month, and I was not
+really feeling like sharing this time.
 
 The next 24 hours were marked by uncertainty, anxiety and some very harsh back-and-forth between our
 hosts and the Airbnb support. Our hosts offered us a 10% price reduction and a studio that was strictly
-inferior: The location was worse, but more importantly it was a single room as opposed to two. Since we
+inferior: The location was worse, and more importantly it was a single room as opposed to two. Since we
 were working and sometimes have overlapping calls, we make it a point to rent apartments with two separate
-rooms. I _have_ taken calls from the bathroom _multiple times_, but it's something I prefer not to have
+rooms. I _have_ taken calls from the bathroom in multiple instances, but it's something I prefer not to have
 to do.
 
 Ultimately, we opted to get a refund on the apartment. That was only so useful, unfortunately,
@@ -42,8 +47,12 @@ back and forth with our hosts and the Airbnb support the entire time.
 
 {{< carousel base="2026/11" images="malaga-park-liza,malaga-park-tobi,malaga-park-oranges" alt="The both of us exploring <i>Parque de Malaga</i>; the city hall, or <i>Ayuntamiento,</i> in the background. Also, oranges!" >}}
 
-So we started looking outside of Malaga, and we ended up stumbling across Marbella, a smaller town 50km
-Southwest of Malaga, also along the Costa del Sol. That Sunday, we took all our luggage and hauled it
+{{< img src="2026/11/malaga-castle-panorama.avif" alt="View from Gibralfaro, a hill towering over the Malaga old town." >}}
+
+{{< carousel base="2026/11" images="malaga-christmas,malaga-cathedral-tower,malaga-cathedral-alley" alt="Christmas decoration in Malaga; the Cathedral from several angles" >}}
+
+So we started looking for apartments outside of Malaga, and we ended up stumbling across Marbella, a smaller town 50km
+Southwest of Malaga along the Costa del Sol. That Sunday, we took all our luggage and hauled it
 to Marbella via bus and train. There was a marathon in Malaga that day, which made it unnecessarily complicated
 to get to the train station, and our door-to-door journey to Marbella ended up taking almost five hours,
 but eventually we made it. It was only later that we found out that there were travel buses that take around
@@ -65,11 +74,15 @@ which ended up with the municipal council being disbanded entirely in 2006.
 I'm not sure how much of a role this plays in the current state of the city, but I will say the city was extremely clean and
 well-maintained, and during our stay there the preparations for Christmas were in full force.
 
+{{< img src="2026/11/marbella-liza-flowers.avif" alt="Quite typical for Marbella are these flowers mounted to the walls." >}}
+
 {{< img src="2026/11/marbella-lights.avif" alt="You can find these golden decorations all over the streets of the old town. I'm not sure they're there throughout the entire year or just for Christmas, but I suspect the latter." >}}
 
 {{< img src="2026/11/marbella-butterfly.avif" alt="These butterflies, among other decorations, were hanging across the streets and the park, reflecting the light in different colors." >}}
 
-{{< carousel base="2026/11" images="marbella-" alt="Christmas decorations in Marbella, as well as the first day of the central Christmas market the day before the first advent." >}}
+{{< carousel base="2026/11" images="marbella-christmas-tree,marbella-christmas-market" alt="Christmas decorations in Marbella, as well as the first day of the central Christmas market the day before the first advent." >}}
+
+I'll get back to Marbella in a bit. But first, I want to talk about day trips.
 
 ## Day Trips
 
@@ -88,7 +101,7 @@ so the area where people really can _live_ is much smaller.
 
 The Rock of Gibraltar incidentally is also the only place in Europe that is home to wild monkeys (Barbary Macaques, technically).
 
-{{< img src="2026/11/gibraltar-angry-monkey.avif" alt="And people <i>really</i> need to learn to <i>not fuck with wild animals</i>. This reminds me of the warnings around the Transfăgărășan in Romania reminding people to not pet the wild bears. I wish I was making this shit up." >}}
+{{< img src="2026/11/gibraltar-angry-monkey.avif" alt="And people <i>really</i> need to learn to <i>not fuck with wild animals</i>. This reminds me of the warnings around the Transfăgărășan in Romania reminding people to not feed the wild bears. I wish I was making this shit up." >}}
 
 The above picture was taken seconds before a tourist had the bright idea of petting the Macaque. The Macaque did not take kindly to that,
 and the situation might have escalated if a security guard hadn't stepped in to keep the Macaque in check with his belt. I strongly feel like
@@ -134,7 +147,65 @@ Every other day or so, we'd grab a Sangria at one of the many bars along the pro
 
 {{< carousel base="2026/11" images="marbella-sunset-fishers,marbella-sunset-liza-beach" alt="Living the good life." >}}
 
+{{< img src="2026/11/marbella-palm-tree-2.avif" alt="Who would want to leave such a place?" >}}
+
+However, we had booked our Marbella accomodation for only three weeks. Towards the end, we were considering simply extending our stay there
+and cancelling our Malaga Airbnb, but ultimately we opted against it since we had wanted to see Malaga, after all. Big mistake.
+
 ## Malaga: Truly, no luck
 
-After spending three weeks in Marbella and enjoying the good life, we eventually headed back to Malaga for our last week.
+After spending three weeks in what felt like paradise, we eventually headed back to Malaga for our last week.
 We still wanted to see the Picasso museum and just ... take in the city, generally.
+Unfortunately, the city was not kind to us. We had paid good money for our next Airbnb, and the pictures looked great!
+It was a maisonette apartment, with the living room on the first floor and the bedroom on the second.
+
+When we got there, we found several things:
+
+1. While it was nominally in a good area, located five minutes from the old town, the street was super shady. A homeless dude was sleeping next to our front door --
+   which I cannot and will not complain about, by the way; the Spanish housing crisis is caused, among other factors, by an influx of digital nomads over the last couple of years,
+   so that apartments are being turned into Airbnbs, so me complaining about homelessness would be quite tonedeaf -- however, that homelass man had a habit of shitting
+   directly on the street, which made leaving our apartment extremely uncomfortable. Also, there was just a lot of trash everywhere, and I suspect a lot of dogshit besides the
+   human one.
+2. In our apartment, the shutters on the only window in the living room were broken, meaning there was no natural light in it at all.
+3. There was mold in the bathroom.
+
+Coming from a lovely and quite affordable apartment in Marbella, five minutes from the ocean, this felt like an insane and quite expensive downgrade.
+We seriously contemplated fighting the landlords on Airbnb, forcing a refund and traveling back to Marbella -- we checked, our old place was still empty
+-- but ultimately decided to just make it through the week.
+
+So we ended up checking out a bunch of places.
+
+{{< carousel base="2026/11" images="malaga-beach-people,malaga-parrot-king,malaga-harbor-ship" alt="Malaga beach and harbor" >}}
+
+We tried checking out a botanical garden, which is quite far from the city center.
+Unfortunately, the opening times on Google Maps were inconsistent; some showed 20:30 as the closing time, others showed 17:30.
+We ended up going anyway and arrived 17:10, only to learn that the garden closes at 17:30 _from November onwards_, explaining
+the inconsistencies on Google Maps. We ended up simply walking back to our place, which was around 7km. We walked down
+Guadalmedina, the river crossing straight through Malaga. It wasn't carrying a lot of water at the time.
+
+{{< img src="2026/11/malaga-guadalmedina.avif" alt="Apparently it's not uncommon for the Guadalmedina to not carry a lot of water at this time of year." >}}
+
+We hiked up some other hills behind Gibralfaro, hoping they would be less touristic. And they were -- it was quite empty,
+and one of our last days in Malaga was shaping up to be a pleasant hike with a great sundown scenery over the city.
+
+Then, unfortunately, Liza's knee started giving out, reminding us that we're both approaching 30, each of us with their own quirks.
+That cut our adventure short, and we ended up hiking up a small hill, maybe 100 meters in height. It was enough to capture some nice views
+of Malaga, but not the spectacular sunset I had hoped for.
+
+{{< carousel base="2026/11" images="malaga-hills-3,malaga-hills-4,malaga-hills-cathedral" alt="Shot close to the Chapel of Monte Calvario; for reference, if you ever visit Malaga :)" >}}
+
+---
+
+And that's it! A lovely month with an abrupt and anticlimactic ending. I wrote it the way I experienced it.
+
+I really miss Marbella. It was an incredibly pleasant place to stay. Probably one of my favorite parts of it was
+the church bells that would play a lullaby for the old town every evening at 10pm. I still get warm and fuzzy feelings
+listening to them. Here's an excerpt. Check loudness levels before playing, I just embedded an mp3 without a lot of leveling :)
+
+<audio controls src="/images/2026/11/marbella-bells-2.mp3"></audio>
+
+The time since Spain has been pretty stressful: We returned to a full to-do list in Germany.
+I'm typing this out during Christmas, since it has been difficult to find free time lately.
+I have more to share, but this has been my longest post by a good margin and am tired of typing.
+
+Stay tuned for more!
